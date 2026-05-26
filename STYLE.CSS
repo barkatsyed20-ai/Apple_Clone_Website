@@ -1,0 +1,627 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+    /* Header */
+
+.navbar{
+    height: 50px;
+    width: 100%;
+    background-color: #fafafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo{
+    margin-left: 62px ;  
+}
+
+.links{
+    margin: 0px 8px;
+    padding: 0px 8px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+      /* sub-navbar */
+
+.sub-navbar{
+    height: 100px;
+    width: 100%;
+    background-color: #fafafc;
+    font-size: 12px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+.mobile a{
+    display: flex;
+    padding: 4px 0px 5px;
+    align-items: center;
+    text-decoration: none;
+}
+
+.mobile {
+    text-align: center;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.emi{
+    height: 34px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    color: #1d1d1f;
+    background-color: #f5f5f7;
+}
+
+.section{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding: 80px 0px 80px;
+}
+
+.heading{
+    font-size: 40px;
+    width: 60%;
+}
+
+.design{
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.cards{
+    height: 680px;
+    min-width: 372px;
+    border-top-left-radius: 28px;
+    border-top-right-radius: 28px;
+    border-bottom-left-radius: 28px;
+    border-bottom-right-radius: 28px;
+    background-size: contain;
+    color: white;
+    margin-right: 20px;
+    
+}
+
+.Apple-intellingence{
+    font-size: 1.5rem;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.AI-opening{
+    font-size: 2rem;
+    margin-top: 10px;
+    margin-left: 20px;
+    font-weight: 700;
+    width: 300px;
+}
+
+.Get{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+.Promotion{
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.promotion-cards{
+    display: flex;
+    justify-content: space-evenly;
+    overflow: scroll;
+}
+
+.AI-opening1{
+    font-size: 2rem;
+    font-weight: 700;
+    width: 350px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+  /* iphone products */
+
+.header-div {
+    display: flex;
+    align-items: baseline;
+}
+
+.explore {
+    width: 85%;
+}
+
+.explore h1 {
+    font-size: 3rem;
+    margin-top: 5rem;
+}
+
+.compare a {
+    font-size: 1rem;
+    color: #0066cc;
+}
+
+.products {
+    height: 1500px;
+    width: 100%;
+    display: flex;
+    overflow: scroll;
+}
+
+.product-card {
+    height: 1400px;
+    min-width: 350px;
+    /* border: 2px solid red; */
+    margin: 20px 20px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.image{
+    min-height: 300px;
+    min-width: 300px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.product-name{
+    text-align: center;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+.ultimate{
+    text-align: center;
+    font-size: 17px;
+    margin-top: 10px;
+}
+
+.price{
+    text-align: center;
+    margin-top: 5px;
+}
+
+.button-group {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.button-group a {
+    color: #0066cc;
+}
+
+.Learn{
+    color:white;
+    border-top-left-radius: 980px;
+    border-top-right-radius: 980px;
+    border-bottom-left-radius: 980px;
+    border-bottom-right-radius: 980px;
+    background-color: #0071e3;
+    font-size: 1.2rem;
+    padding: 8px 12px 8px 12px;
+    border: 1px solid transparent;
+    cursor: pointer;
+}
+
+.price p {
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+.image1{
+    height: 56px;
+    width: 42px;
+    background-size: cover;
+}
+
+.feature-group {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+
+.feature-group p {
+    font-size: 0.9rem;
+    margin-top: 20px;
+}
+
+/* .feature-group1 {
+    height: 56px;
+    width: 42px;
+} */
+
+.iphone-products{
+    background-color: #f5f5f7;
+    width: 100%;
+}
+
+.header-div {
+    background-color: #f5f5f7;
+    margin-top: 200px;
+    margin-left: 40px;
+}
+
+.apple-best{
+    height: 100vh;
+    min-width: 100%;
+    padding-top: 100px;
+    background-color: #f5f5f7;
+
+}
+
+.best{
+    height: 120px;
+    width: 100%;
+    display: flex;
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-content: space-between;
+    align-items: flex-end;
+    
+}
+
+.best-place{
+    height: 120px;
+    font-size: 2rem;
+    width: 35%;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 40px;
+
+}
+
+.card-model{
+    height: 320px;
+    width: 100%;
+    margin-top: 100px;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+.group-cards{
+    overflow:auto;
+}
+
+
+.best-cards{
+    height: 320px;
+    width: 380px;
+    padding: 20px 20px 20px 20px;
+    background-color: white;
+    border-radius: 15px 15px 15px 15px;
+    margin-right: 16px;
+}
+
+.best-cards:hover{
+    transform:scale(1.01);
+    border-radius: 15px 15px 15px 15px;
+    /* margin-right: 16px; */
+}
+
+.best-card-icon{
+    height: 40px;
+    width: 40px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    margin-bottom: 20px;
+}
+
+.best-card-heading p{
+    font-size: 30px;
+    font-weight: 700;
+    width: 300px;
+}
+
+.best-card-description p{
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin-top: 20px;
+}
+
+.add-button a{
+    font-size: 30px;
+    color: white;
+}
+
+.add-button {
+    height: 40px;
+    width: 40px;
+    text-align:center;
+    border-radius: 100%;
+    background-color: black;
+    position: relative;
+    left: 90%;
+    top: 16px;
+}
+
+.group-cards{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+/* APPLE ACCESSORIES */
+
+.apple-accessories{
+    height: 100vh;
+    width: 100%;
+    border: 2px solid red;
+    margin-top: 200px;
+}
+
+.accessories-header{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: baseline;
+    border: 2px solid black;
+    margin-top: 20px;
+}
+
+.iphone-essentials p {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.iphone-essentials {
+    width: 85%;
+}
+
+.all-iphone a {
+    color: #0066cc;
+}
+
+.essential-card-block {
+    height: 600px;
+    width: 600px;
+    border: 2px solid purple;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 30px;
+    background-size: cover;
+}
+
+
+.iphone-menu{
+    margin-top: 200px;
+    background-color: #f5f5f7;
+}
+/* Title */
+.iphone-title {
+  font-size: 3.5rem;
+  margin-left: 150px;
+  font-weight: 600;
+  margin-top: 100px;
+  margin-bottom: 30px;
+}
+
+/* Container */
+.iphone-menu-container {
+  display: flex;
+  gap: 60px;
+  margin-left: 150px;
+}
+
+/* --- Explore Column --- */
+.explore-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.explore-heading {
+  font-size: 1.1rem;
+  color: #6e6e73;
+  font-weight: 500;
+}
+
+.explore-list, .explore-sublist {
+  list-style: none;
+}
+
+.explore-link {
+  text-decoration: none;
+  font-size: 1.8rem;
+  color: #1d1d1f;
+  display: block;
+  margin: 6px 0;
+}
+
+.explore-link:hover {
+  color: #0071e3;
+}
+
+.explore-highlight {
+  font-weight: 600;
+  font-size: 2rem;
+}
+
+.explore-sub-link {
+  font-size: 0.95rem;
+  color: #3a3a3c;
+  text-decoration: none;
+  display: block;
+  margin: 4px 0;
+}
+
+.explore-sub-link:hover {
+  color: #0071e3;
+}
+
+/* --- Shop Column --- */
+.shop-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.shop-heading {
+  font-size: 1.1rem;
+  color: #6e6e73;
+  font-weight: 500;
+}
+
+.shop-list {
+  list-style: none;
+}
+
+.shop-link {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: #1d1d1f;
+  display: block;
+  margin: 6px 0;
+}
+
+.shop-link:hover {
+  color: #0071e3;
+}
+
+/* --- More Column --- */
+.more-column {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.more-heading {
+  font-size: 1.1rem;
+  color: #6e6e73;
+  font-weight: 500;
+}
+
+.more-list {
+  list-style: none;
+}
+
+.more-link {
+  text-decoration: none;
+  font-size: 1.2rem;
+  color: #1d1d1f;
+  display: block;
+  margin: 6px 0;
+  font-weight: 500;
+}
+
+.more-link:hover {
+  color: #0071e3;
+}
+
+.apple-footer {
+  background-color: #f5f5f7;
+  padding: 40px 60px;
+  width: 100%;
+  color: #333;
+  font-size: 1rem;
+  margin-top: 200px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.footer-column {
+  width: 18%;
+  min-width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-title {
+  font-weight: bold;
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #000;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 15px;
+}
+
+.footer-links li {
+  margin: 6px 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #000;
+}
+
+/* Bottom Footer */
+.footer-bottom {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #666;
+  margin-left: 200px;
+  margin-right: 200px;
+}
+
+.footer-small {
+  margin-bottom: 10px;
+}
+
+.footer-small a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.footer-bottom hr {
+  margin: 15px 0;
+  border: 0.5px solid #ddd;
+}
+
+.footer-bottom-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  margin: 0;
+  gap: 15px;
+}
+
+.footer-bottom-links li {
+  color: #666;
+}
+
+.footer-bottom-links a {
+  text-decoration: none;
+  color: #666;
+}
+
+.footer-bottom-links a:hover {
+  color: #000;
+}
+
+.footer-location {
+  margin-left: auto;
+  font-weight: bold;
+}
+
